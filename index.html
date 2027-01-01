@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Ati Safari'yi Windows bilgisayarına indir.">
+<title>Ati Safari</title>
+<link rel="icon" href="simge.png">
+<style>
+  :root { --zemin: #17181c; --yuzey: #23272f; --cizgi: #343a45; --yazi: #f1f2f5; --soluk: #a6acb8; --yesil: #2fc59a; --yesil-koyu: #06281f; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; overflow-x: hidden; color: var(--yazi);
+    background: radial-gradient(60rem 40rem at 8% -10%, #2a3757 0, transparent 70%), radial-gradient(50rem 36rem at 100% 105%, #46302f 0, transparent 70%), var(--zemin);
+    font: 1.0625rem/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  }
+  a { color: var(--yesil); text-underline-offset: .2em; }
+  :focus-visible { outline: 2px solid var(--yesil); outline-offset: 4px; border-radius: 8px; }
+  main { max-width: 76rem; margin: 0 auto; padding: clamp(2rem, 6vw, 5.5rem) clamp(1.25rem, 5vw, 3rem) 3rem; display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .logo { display: block; width: 8.5rem; height: auto; margin-bottom: 2rem; }
+  h1 { font: 600 clamp(2.5rem, 5vw, 3.5rem)/1.05 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing: -.02em; }
+  .ozet { margin-top: 1rem; color: var(--soluk); font-size: 1.1875rem; max-width: 30ch; }
+  .indir {
+    display: inline-block; margin-top: 2rem; padding: .875rem 2rem; border-radius: 999px;
+    background: var(--yesil); color: var(--yesil-koyu); font-weight: 600; font-size: 1.125rem; text-decoration: none; transition: background .2s, transform .2s;
+  }
+  .indir:hover { background: #4ad8af; }
+  .indir:active { transform: scale(.98); }
+  .kucuk { margin-top: .875rem; color: var(--soluk); font-size: .9375rem; }
+  .baska { margin-top: 1rem; padding: .75rem 1rem; border: 1px solid var(--cizgi); border-radius: 14px; background: var(--yuzey); font-size: .9375rem; }
+  .ekran { width: min(66rem, 150%); max-width: none; height: auto; border-radius: 12px; box-shadow: 0 0 0 1px var(--cizgi), 0 2rem 5rem #0009; }
+  section { grid-column: 1 / -1; padding-top: 2.5rem; border-top: 1px solid var(--cizgi); display: grid; grid-template-columns: inherit; gap: inherit; }
+  h2 { font: 600 1.5rem/1.25 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing: -.01em; }
+  ol { padding-left: 1.5rem; max-width: 62ch; }
+  li { padding-left: .5rem; }
+  li + li { margin-top: .875rem; }
+  li::marker { color: var(--yesil); font-weight: 600; }
+  li span { color: var(--soluk); }
+  h3 { font-size: 1.0625rem; font-weight: 600; }
+  h3 span { margin-left: .5rem; color: var(--soluk); font-weight: 400; font-size: .9375rem; }
+  ul { margin: .5rem 0 1.75rem; padding-left: 1.25rem; max-width: 62ch; color: var(--soluk); }
+  ul li + li { margin-top: .25rem; }
+  footer { max-width: 76rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem) 3rem; color: var(--soluk); font-size: .875rem; }
+  code { font: .8125rem/1.5 Consolas, monospace; overflow-wrap: anywhere; }
+  @media (max-width: 56rem) {
+    main, section { grid-template-columns: minmax(0, 1fr); }
+    .ekran { width: 100%; }
+    section { gap: 1.25rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .indir { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <img class="logo" src="logo.png" width="462" height="254" alt="">
+    <h1>Ati Safari</h1>
+    <p class="ozet">Reklamları engelleyen, sade ve Türkçe bir tarayıcı.</p>
+    <a class="indir" href="Ati-Safari-Setup.exe" download>Windows için indir</a>
+    <p class="kucuk">Sürüm 2.1.18, 4,1 MB. Windows 11 için.</p>
+    <p class="baska" id="baska" hidden>Ati Safari yalnızca Windows bilgisayarlarda çalışır. Bu sayfayı bilgisayarında aç.</p>
+  </div>
+  <img class="ekran" src="ekran.png" width="1264" height="812" alt="Ati Safari'nin başlangıç sayfası">
+  <section>
+    <h2>Kurulum</h2>
+    <ol>
+      <li>İndirilen <strong>Ati-Safari-Setup</strong> dosyasını aç. <span>Tarayıcın dosyayı saklamak isteyip istemediğini sorarsa sakla.</span></li>
+      <li>Windows “Kişisel bilgisayarınızı korudu” derse <strong>Ek bilgi</strong>'ye, sonra <strong>Yine de çalıştır</strong>'a bas. <span>Dosya kayıtlı bir şirket adına imzalanmadığı için Windows bunu sorar.</span></li>
+      <li><strong>Kur</strong>'a bas. <span>Yeni sürümler bundan sonra kendiliğinden gelir, bu sayfaya dönmen gerekmez.</span></li>
+    </ol>
+  </section>
+  <section><h2>Yenilikler</h2><div><h3>2.1.17 <span>1 Ocak 2027</span></h3><ul><li>İndirilenler yenilendi: indirme s&#252;rerken d&#252;ğme uzayıp y&#252;zdeyi g&#246;steriyor, liste damla gibi a&#231;ılıyor</li></ul><h3>2.1.16 <span>1 Ocak 2027</span></h3><ul><li>Yeni s&#252;r&#252;mler artık internetten kendiliğinden geliyor</li></ul><h3>2.1.15 <span>1 Ocak 2027</span></h3><ul><li>PDF, Word, Excel ve metin dosyaları Ati Safari&#39;nin kendi okuyucusunda a&#231;ılıyor</li></ul></div></section>
+</main>
+<footer>
+  <p>Setup dosyasının SHA-256 özeti: <code>27a01f0e1f60e6dddebf5246e4aa5b8d5cf3258ab32f88cfa4d5c7193997deaf</code></p>
+  <p><a href="lisanslar.txt">Kullanılan yazılımların lisansları</a></p>
+</footer>
+<script>
+  if (!/Windows/.test(navigator.userAgent)) document.getElementById('baska').hidden = false;
+</script>
+</body>
+</html>
